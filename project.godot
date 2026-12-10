@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="2D game"
+run/main_scene="uid://bk45h5r121o15"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -26,6 +27,7 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 [physics]
 
 3d/physics_engine="Jolt Physics"
+2d/default_gravity=1971.3310000000001
 
 [rendering]
 
