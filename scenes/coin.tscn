@@ -39,17 +39,21 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_i64fm"]
+
 [node name="coin" type="Area2D" unique_id=303898495 groups=["coin"]]
 script = ExtResource("1_i64fm")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=553482261]
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1004092397]
-position = Vector2(5, 2.5)
-scale = Vector2(2, 1.5)
+position = Vector2(4, 1.0000005)
+scale = Vector2(2.1999998, 1.8)
 sprite_frames = SubResource("SpriteFrames_wlb43")
 animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.9129202
+frame_progress = 0.13485725
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=553482261]
+position = Vector2(3, 1)
+shape = SubResource("CircleShape2D_i64fm")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
