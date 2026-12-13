@@ -5,7 +5,7 @@ const SPEED = 300.0
 const JUMP_VELOCITY = -800
 
 var start_position = Vector2(373.0, 131.0)
-
+var coin_cointer = 0 
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -30,3 +30,9 @@ func _physics_process(delta: float) -> void:
 	if position.y > 1000:
 		
 		position = start_position
+
+
+
+
+func set_coin(new_coin_coint: int) -> void:
+	pass
