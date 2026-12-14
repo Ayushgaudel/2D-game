@@ -1,0 +1,34 @@
+## PARKOUR GAME:
+
+### ABOUT:
+I have made a 2d game, in which you are spawned as a slime, your role is to collect all the coins and
+complete 3 of the parkour, there are 3 parkour 2 on the right and 1 in the left which is very big as 
+compared to other 2.
+
+This is very tough game to complete, you have to complete this game if you try you have to complete this game.
+
+
+
+
+
+### SCREENSHOTS:
+<img width="652" height="360" alt="Screenshot 2026-12-14 at 8 41 12 PM" src="https://github.com/user-attachments/assets/6ed96799-b959-4006-bf26-452342a7c72d" />
+<img width="592" height="328" alt="Screenshot 2026-12-14 at 8 59 02 PM" src="https://github.com/user-attachments/assets/b63cd5d0-2877-47db-867a-45f96fde825f" />
+
+
+As above shown in the screenshot, the game interface is like this.
+
+
+
+### PLAYER MANAUL:
+
+#### HOW TO PLAY:
+this game is simple to play, you have to press right and left arrow
+key to move right and left.
+you have to press spacebar to jump.
+
+
+#### FEATURES:
+When you play this game you get addicted to the sound effects
+the sound effect of jumping and collecting coins
+make you feel to collect them all, and keeps making you jump.
