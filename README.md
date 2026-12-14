@@ -32,3 +32,10 @@ you have to press spacebar to jump.
 When you play this game you get addicted to the sound effects
 the sound effect of jumping and collecting coins
 make you feel to collect them all, and keeps making you jump.
+
+
+
+
+#### INSPIRATION:
+I was bored of playing simple parkour game so i decided to make a game in which we have tough parkour and
+crazy sound effects. So i decided to make this game.
