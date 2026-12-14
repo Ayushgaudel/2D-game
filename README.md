@@ -12,7 +12,8 @@ This is very tough game to complete, you have to complete this game if you try y
 
 
 ### SCREENSHOTS:
-<img width="652" height="360" alt="Screenshot 2026-12-14 at 8 41 12 PM" src="https://github.com/user-attachments/assets/6ed96799-b959-4006-bf26-452342a7c72d" />
+<img width="587" height="334" alt="Screenshot 2026-12-13 at 11 17 16 PM" src="https://github.com/user-attachments/assets/b0f688f8-46e0-4658-a1cb-88095beaa60c" />
+
 <img width="592" height="328" alt="Screenshot 2026-12-14 at 8 59 02 PM" src="https://github.com/user-attachments/assets/b63cd5d0-2877-47db-867a-45f96fde825f" />
 
 
