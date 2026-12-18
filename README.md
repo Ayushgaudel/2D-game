@@ -19,7 +19,8 @@ This is very tough game to complete, you have to complete this game if you try y
 
 As above shown in the screenshot, the game interface is like this.
 
-
+### Enemy:
+There are some enemy which can't move but if you touch them you die and respawn 
 
 ### PLAYER MANAUL:
 
