@@ -529,7 +529,7 @@ position = Vector2(1058, -710)
 position = Vector2(-328, 6)
 
 [node name="player" parent="." unique_id=343268988 instance=ExtResource("3_mx8sn")]
-position = Vector2(49, 4)
+position = Vector2(60, 8)
 scale = Vector2(1, 1)
 
 [node name="enemy" type="Node" parent="." unique_id=1081353678]
